@@ -1,0 +1,35 @@
+Ciclo de vida del software :
+Expediente de software.
+                                -> Análisis: - Estudio y requisitios.
+                                             - Estimación de los puntos críticos: A que fases pertenece y cómo resolverlo.
+                                             - Metodologías a aplicar.
+                                -> Diseño
+                                -> Implementación
+                                -> Test / Pruebas
+                                -> Entrega: Fecha Estimada: - En base al estudio: Requisitos correctos y puntos críticos nos da una fecha estimada.
+
+                                -> Fase 0 : Planificación y herramientas
+                                   - Objetivo : decidir SI vale la pena, que queda fuera y con que se va a trabajar.
+                                   - Alcance : app de consola que simula el pedido, diseño de las bases de datos y prototipo de la UI futura.
+                                   - Fuera de Alcance : Pagos reales, cuentas de usuarios y interfaz definitva.
+                                   - Herramientas por necesidad :
+                                       Necesidad: - IDE: IntelliJ.
+                                                  - BBDD: MySQL / SQLite (Maestra e histórica)
+                                                  - Gestión de trabajo y planificación: ClickUp.
+                                                  - Documentación del proyecto: Documentos .md por fase.
+                                                  - Control de versiones y copias de seguridad: Git / GitHub.
+                                   - Metodología : - Cascada.
+                                                   - Prototipado.
+                                                   - Iterativo.
+                                                   - Design thinking.
+                                                   - Kanvan
+
+                                -> Fase 1 : Análisis
+                                    - Objetivo : Entender que hay que construir, sin decidir como.
+                                    - Cómo hacerlo : - Leer el enunciado y extraer los requisitos funcionales numerados.
+                                                     - Identificar reglas del negocio: "salir en cualquier momento", precios por linea, descuento solo al final segun el tipo de pedido.
+                                                     - Identificar entidades candidatas : Pizza, Extra, Masa, Tamaño, Pedido, Promoción, Pizzeria.
+
+
+                                -> Fase 2 : Diseño
+                                    -> 2.1 Diseño de estructuras de datos : estructuras/

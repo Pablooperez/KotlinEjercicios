@@ -74,3 +74,18 @@ Tenemos Intellij y Datagrid. Bases de datos. En intelli hacemos un proyecto con:
                                                                                                - Identificar y características para la BBDD Maestro - Histórico - Temporal.
 
                                                                              - Comunicación directa entre Intellij y Datagrid.
+
+ACCESO A DATOS :
+
+-> 3 TIPOS SEGÚN COMO SE GESTIONAN LOS DATOS EN EL TIEMPO Y SU USO :
+             - MAESTRA: Fuente única de verdad para los datos del negocio compartidos (clientes, productos).
+             - HISTÓRICA: Conserva todos los estados pasados, solo se añade, nunca se borra; el borrado es virtual.
+             - TEMPORAL: El tiempo es una dimensión del dato, consultas "como era en una fecha".
+
+             -> MAESTRA : Insert - Update - Select. Ej: "Dato oficial de hoy".
+             -> HISTÓRICA : Insert - Select. Ej: "¿Quién cambió qué?"
+             -> TEMPORAL : Insert - Select. Ej: "¿Qué valía el día X?"
+
+             - Criterios para una buena BD MAESTRA :
+                - Fuente Única (SoR) : Cada entidad tiene su sistema de autoridad.
+                -
